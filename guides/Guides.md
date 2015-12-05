@@ -1,0 +1,5 @@
+This section of the Wiki consists of step-by-step guides covering various aspects of the IBM MQ Appliance.
+
+Start with the [[Getting Started]]
+
+The guides relating to Disaster Recovery (DR) can be found [[DR|here]]
