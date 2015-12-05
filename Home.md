@@ -2,6 +2,6 @@ Welcome to the mq-appliance wiki!
 
 The wiki is divided into several sections:
 
-* [[Guides||Guides]]
+* [[Guides||guides/Guides]]
 
 * Hints and Tips
