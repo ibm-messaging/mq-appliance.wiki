@@ -2,4 +2,4 @@ This section of the Wiki consists of step-by-step guides covering various aspect
 
 Start with the [[Getting Started]]
 
-The guides relating to Disaster Recovery (DR) can be found [[DR|here]]
+The guides relating to Disaster Recovery (DR) can be found [[here|DR_guides]]
