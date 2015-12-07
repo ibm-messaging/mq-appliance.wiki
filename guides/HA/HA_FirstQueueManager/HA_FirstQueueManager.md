@@ -7,11 +7,11 @@ I use IPv4 addresses and use a class C private network for each HA interface.
 
 The HA IP addresses for these appliances are as follows:
 
-| Interface | quirinus | romulus |
-| --------- | -------- | ------- |
-| eth13     | 192.168.13.149 | 192.168.13.150 |
-| eth17     | 192.168.17.149 | 192.168.17.150 |
-| eth21     | 192.168.21.149 | 192.168.21.150 |
+Interface | quirinus | romulus
+--------- | -------- | -------
+eth13     | 192.168.13.149 | 192.168.13.150
+eth17     | 192.168.17.149 | 192.168.17.150
+eth21     | 192.168.21.149 | 192.168.21.150
 
 # Creating the HA Group
 To create the HA Group, I ran the following command on romulus:
