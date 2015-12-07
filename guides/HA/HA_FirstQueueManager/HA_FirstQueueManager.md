@@ -1,4 +1,5 @@
-This guide will show you how to create a High Availability Group consisting of two IBM MQ Appliances and then create a High Availability queue manager.
+This guide will show you how to create a High Availability Group consisting of
+two IBM MQ Appliances and then create a High Availability queue manager.
 
 # My Configuration
 My two IBM MQ Appliances are named quirinus and romulus.
@@ -12,6 +13,12 @@ Interface | quirinus | romulus
 eth13     | 192.168.13.149 | 192.168.13.150
 eth17     | 192.168.17.149 | 192.168.17.150
 eth21     | 192.168.21.149 | 192.168.21.150
+
+| Interface | quirinus       | romulus        |
+|-----------|----------------|----------------|
+| eth13     | 192.168.13.149 | 192.168.13.150 |
+| eth17     | 192.168.17.149 | 192.168.15.150 |
+| eth21     | 192.168.21.149 | 192.168.21.150 |
 
 # Creating the HA Group
 To create the HA Group, I ran the following command on romulus:
