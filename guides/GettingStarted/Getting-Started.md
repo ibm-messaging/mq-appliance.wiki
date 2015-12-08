@@ -16,13 +16,13 @@ number of ways you can access the console:
 1. you can plug in a computer to the physical console port on the appliance
 2. you can use a KVM switch if you have one in the rack where the appliance
 is installed
-3. if you have the appropriate software you can access the KVM switch over a LANN
+3. if you have the appropriate software you can access the KVM switch over a LAN
 
 The main things you have to do in the startup wizard are:
 
 1. answer a question about whether the appliance is licensed for enterprise
-use, if it is licensed as a M2000A appliance which uses all of the CPU capacity,
-or if it is licensed as a M2000B appliance which uses a subset of the CPU
+use, if it is licensed as an M2000A appliance which uses all of the CPU capacity,
+or if it is licensed as an M2000B appliance which uses a subset of the CPU
 capacity
 2. choose a new password for the admin user
 3. run the Install Wizard and set up at least one network interface for the
@@ -31,7 +31,7 @@ Web UI; I suggest one of the management ports, either mgt0 or mgt1
 necessary for a standalone appliance but it is required to use DR or HA on the
 appliance so it is good practice to define a unique identifier for each
 appliance
-5. cofigure remote management access for at least the Web UI as that is
+5. configure remote management access for at least the Web UI as that is
 necessary to accept the license for the appliance
 
 I usually configure the HA or DR interface(s) in the wizard but if you do not
