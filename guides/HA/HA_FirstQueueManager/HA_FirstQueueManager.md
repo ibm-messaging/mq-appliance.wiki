@@ -8,16 +8,10 @@ I use IPv4 addresses and use a class C private network for each HA interface.
 
 The HA IP addresses for these appliances are as follows:
 
-Interface | quirinus | romulus
---------- | -------- | -------
-eth13     | 192.168.13.149 | 192.168.13.150
-eth17     | 192.168.17.149 | 192.168.17.150
-eth21     | 192.168.21.149 | 192.168.21.150
-
 | Interface | quirinus       | romulus        |
 |-----------|----------------|----------------|
 | eth13     | 192.168.13.149 | 192.168.13.150 |
-| eth17     | 192.168.17.149 | 192.168.15.150 |
+| eth17     | 192.168.17.149 | 192.168.17.150 |
 | eth21     | 192.168.21.149 | 192.168.21.150 |
 
 # Creating the HA Group
@@ -50,7 +44,7 @@ Appliance romulus: Online
 ```
 
 The last two lines confirm that the HA group has been configured correctly
-asboth appliances are Online.
+as both appliances are Online.
 
 # Creating the queue manager
 To create an HA queue manager on quirinus I ran the following command:
