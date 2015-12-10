@@ -14,4 +14,4 @@ Definition Table for a queue manager. The command is:
 ```
 rcrmqobj -m <your queue manager name> -t clchltab
 ```
-This command will generate a file named ```<queue manager name>```_AMQCLCHL.TAB in the mqbackup: location.
+This command will generate a file named ```<queue manager name>_AMQCLCHL.TAB``` in the mqbackup: location.
