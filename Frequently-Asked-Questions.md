@@ -18,5 +18,9 @@ We have started shipping network cables suitable for these interfaces with the a
 
 The network cables included with the appliance are:
 
-* 2x40K5675 which are 10m Ethernet cables, suitable for connecting eth13 and eth17
-* 1x95Y1634 which is a Direct Attach Copper (DAC) cable of 5m, suitable for connecting eth21
+* 2x IBM P/N 40K5675 or FRU P/N 40K8979 which are 10m Ethernet CAT5e cables with RJ45 connectors, suitable for connecting eth13 and eth17
+* 1x IBM P/N 95Y1634 or FRU P/N 90Y9432 which is a 5m Direct Attach Copper (DAC) 10GbE cable with SFP+ connectors, suitable for connecting eth21
+
+These cables should allow you to connect two appliances that are in adjacent racks.
+
+If possible, it is recommended that all three interfaces are directly connected, so eth13 of one appliance is directly connected with a single cable to eth13 of the other appliance, and similarly for the other interface. If it is necessary to include switches then independent switches should be used for the three interfaces so there is no single point of failure that will affect more than one interface.
