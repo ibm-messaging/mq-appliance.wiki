@@ -1,5 +1,14 @@
-Welcome to the mq-appliance wiki. Here you will find information about using
-the IBM MQ Appliance, including [[Step-by-step Guides|Guides]] and
-[[Hints and Tips|Hints-and-Tips]].
+This page contains some frequently asked questions concerning the IBM MQ Appliance, with answers.
 
-You can find Frequently Asked Questions, with answers, [[here|Frequently-Asked-Questions]].
+# High Availability (HA)
+
+## Cabling
+
+### Question
+What are the options for cabling the High Availability interfaces on the IBM MQ Appliance?
+
+### Answer
+In order to use the High Availability support of the IBM MQ Appliance, it is necessary to connect three interfaces of a pair of appliances that will form an HA Group:
+eth13
+eth17
+eth21
