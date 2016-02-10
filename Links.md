@@ -8,7 +8,7 @@ This page contains useful links relating to the IBM MQ Appliance.
 
 [[Second Performance Report, including information on HA and DR|http://www-01.ibm.com/support/docview.wss?uid=swg24041474]]
 
-# Integration with IBM Monitoring Products
+# Integration with IBM Management Products
 
 [[IBM Tivoli Composite Application Manager for Appliacations (ITCAM)|http://www-01.ibm.com/support/docview.wss?uid=swg21700672]]
 
