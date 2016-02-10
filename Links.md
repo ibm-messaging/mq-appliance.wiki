@@ -10,6 +10,6 @@ This page contains useful links relating to the IBM MQ Appliance.
 
 # Integration with IBM Management Products
 
-[[IBM Tivoli Composite Application Manager for Appliacations (ITCAM)|http://www-01.ibm.com/support/docview.wss?uid=swg21700672]]
+[[IBM Tivoli Composite Application Manager for Applications (ITCAM)|http://www-01.ibm.com/support/docview.wss?uid=swg21700672]]
 
 [[IBM SmartCloud Application Performance Management|http://www-01.ibm.com/support/docview.wss?uid=swg21973806]]
