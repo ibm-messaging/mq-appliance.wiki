@@ -1,42 +1,56 @@
-There are now example expect scripts available on the github. These are to assist MQ Appliance users with basic functions that may need to be carried out. The scripts can be found in the mq-appliance/config/samples/ directory.
+# Sample Expect Scripts
+There are now example expect scripts available on the github. These are to assist MQ Appliance users with basic functions that may need to be carried out. The scripts can be found in the **mq-appliance/config/samples/** directory.
 
 The scripts available and how to use them:
 
-**1. updatefirmware.exp**
-run using: expect updatefirmware.exp -appliance_password <appliance password>
+## 1. updatefirmware.exp
 
-A script to upgrade the firmware of an MQ Appliance to the
+_run using: expect updatefirmware.exp -appliance_password <appliance password>_
+
+**What it does:** A script to upgrade the firmware of an MQ Appliance to the
 required level. 
 
-The script takes 1 argument: -appliance_password <appliance password>
+**What arguments it takes:** The script takes 1 argument: -appliance_password <appliance password>
 
-You must change the variables: applianceIP, applianceLogin and firmwareSourceLocation to suit your appliance. applianceLogin is the username for your appliance and the firmwareSourceLocation is the remote location of your *.scrypt3 upgrade file.
+**More information:** You must change the variables: applianceIP, applianceLogin and firmwareSourceLocation to suit your appliance. applianceLogin is the username for your appliance and the firmwareSourceLocation is the remote location of your *.scrypt3 upgrade file.
 
 You will be prompted for the password to the remote location of your *.scrypt3 file.
 
-**2. qm_log.exp**
-run using: expect qm_log.exp -appliance_password <appliance password>
+## 2. qm_log.exp
 
-A script to download a specific queue manager error log file from
+_run using: expect qm_log.exp -appliance_password <appliance password>_
+
+**What it does:** A script to download a specific queue manager error log file from
 an MQ appliance to the local machine.
 
-The script takes 1 argument: -appliance_password <appliance password>
+**What arguments it takes:** The script takes 1 argument: -appliance_password <appliance password>
 
-You must change the variables: applianceIP, applianceLogin, qmName and qmLogFileName to suit your appliance. applianceLogin is the username for your appliance, qmName is the name of the Queue Manager that you wish to download an error log file from and the qmLogFileName is the name of the error log. You can leave this as the default AMQERR01.LOG to download the most recent error log.
+**More information:** You must change the variables: applianceIP, applianceLogin, qmName and qmLogFileName to suit your appliance. applianceLogin is the username for your appliance, qmName is the name of the Queue Manager that you wish to download an error log file from and the qmLogFileName is the name of the error log. You can leave this as the default AMQERR01.LOG to download the most recent error log.
 
 You can view an entire list of the error logs on the appliance by opening an ssh session and typing:
-# config
-# dir mqerr:/qmgrs/<QMGR NAME>   
+config
+dir mqerr:/qmgrs/<QMGR NAME>   
 
 The error log file will be downloaded into the current working directory, and you will be prompted for the password to the current machine.
 
-3. backup.exp
+## 3. backup.exp
 
-An example script to backup configuration data from MQ appliance.
-## The files will be downloaded to the machine where script is        ##
-## executed into a new folder in current working directory named:     ##
-##      'applianceBackup<timestamp>'                                  ##
-##                                                                    ##
+_run using: expect qm_log.exp -appliance_password <appliance password>_
 
-##                                                                    ##
-########################################################################
+**What it does:** An example script to backup configuration data from MQ appliance.
+
+**What arguments it takes:** The script takes 1 argument: -appliance_password <appliance password>
+
+**More information:** 
+         List of files backed up:
+              -> System config: autoconfig.cfg
+              -> Users: user_backup
+              -> Per QM Backups:
+                     - QM INI file: <QM_NAME>.ini
+                     - QM Config file: <QM_NAME>.cfg
+                     - QM Key Repos and Password: <QM_NAME>_keyrepos.tar.gz
+                                                & <QM_NAME>keybackup_password.txt 
+
+The files will be downloaded to the machine where script is executed into a new folder in current working directory named: 'applianceBackup<timestamp>'. Information about how to restore an appliance from these files can be found in the MQ Appliance infocenter.
+
+
