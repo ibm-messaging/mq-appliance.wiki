@@ -45,10 +45,9 @@ _run using: expect qm_log.exp -appliance_password <appliance password>_
 _List of files backed up:_
 *               System config: autoconfig.cfg
 *               Users: user_backup  
-_Per QM Backups:_
-*               QM INI file: <QM_NAME>.ini
-*               QM Config file: <QM_NAME>.cfg
-*               QM Key Repos and Password: <QM_NAME>_keyrepos.tar.gz & <QM_NAME>keybackup_password.txt 
+*               _Per Queue Manager:_ QM INI file: <QM_NAME>.ini
+*               _Per Queue Manager:_QM Config file: <QM_NAME>.cfg
+*               _Per Queue Manager:_QM Key Repos and Password: <QM_NAME>_keyrepos.tar.gz & <QM_NAME>keybackup_password.txt 
 
 The files will be downloaded to the machine where script is executed into a new folder in current working directory named: 'applianceBackup<timestamp>'. Information about how to restore an appliance from these files can be found in the MQ Appliance infocenter.
 
