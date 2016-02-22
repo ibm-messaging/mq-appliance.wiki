@@ -2,7 +2,7 @@ There are now example expect scripts available on the github. These are to assis
 
 The scripts available and how to use them:
 
-**1. updatefirmware.exp **
+**1. updatefirmware.exp**
 run using: expect updatefirmware.exp -appliance_password <appliance password>
 
 A script to upgrade the firmware of an MQ Appliance to the
@@ -31,3 +31,12 @@ You can view an entire list of the error logs on the appliance by opening an ssh
 The error log file will be downloaded into the current working directory, and you will be prompted for the password to the current machine.
 
 3. backup.exp
+
+An example script to backup configuration data from MQ appliance.
+## The files will be downloaded to the machine where script is        ##
+## executed into a new folder in current working directory named:     ##
+##      'applianceBackup<timestamp>'                                  ##
+##                                                                    ##
+
+##                                                                    ##
+########################################################################
