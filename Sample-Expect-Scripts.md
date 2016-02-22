@@ -1,10 +1,12 @@
 # Sample Expect Scripts
-There are now example expect scripts available on the github. These are to assist MQ Appliance users with basic functions that may need to be carried out. The scripts can be found in the **mq-appliance/config/samples/** directory.
+In this project you will find a number of 'expect' scripts, which assist MQ Appliance users with automating basic administration tasks. The scripts can be found in the **mq-appliance/config/samples/** directory.
+
+Please remember that these scripts are intended to provide education and examples of automating such tasks - feel free to take them and modify for your environment, extend as appropriate, or create your own for other similar tasks.  Pull requests for modifications or samples which may be useful to the wider community are welcome.  All are shared under the Eclipse Public license.
 
 Expect is an extension of the scripting language Tcl and is intended to be used for automation of tasks. More information can be found here:  
 [Expect Homepage](http://expect.sourceforge.net/)
 
-The scripts available and how to use them:
+Overview of scripts currently available and how to use them:
 
 ## 1. updatefirmware.exp
 
