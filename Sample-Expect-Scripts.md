@@ -1,7 +1,8 @@
 # Sample Expect Scripts
 There are now example expect scripts available on the github. These are to assist MQ Appliance users with basic functions that may need to be carried out. The scripts can be found in the **mq-appliance/config/samples/** directory.
 
-Expect is an extension of the scripting language Tcl and is intended to be used for automation of tasks. More information can be found here: [Expect Homepage](http://expect.sourceforge.net/)
+Expect is an extension of the scripting language Tcl and is intended to be used for automation of tasks. More information can be found here:  
+[Expect Homepage](http://expect.sourceforge.net/)
 
 The scripts available and how to use them:
 
