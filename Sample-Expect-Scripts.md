@@ -56,4 +56,17 @@ _List of files backed up:_
 
 The files will be downloaded to the machine where script is executed into a new folder in current working directory named: 'applianceBackup<timestamp>'. Information about how to restore an appliance from these files can be found in the MQ Appliance infocenter.
 
+## 4. createmqm.exp
+
+_run using: expect createmqm.exp appliance-ip userid password qmgrname_
+
+**What it does:** An example script to create a queue manager on the specified appliance with the specified name
+
+**What arguments it takes:** The script takes 4 arguments in this order:
+1. appliance IP address
+2. appliance user name
+3. appliance password
+4. desired queue manager name
+
+**More information:**  The queue manager will be created with the default filesystem size. 
 
